@@ -1,0 +1,26 @@
+# ROS2
+build/
+install/
+log/
+
+# Colcon
+.colcon/
+
+# VSCode
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Linux
+*~
+*.swp
+
+# Arduino
+*.bin
+*.elf
